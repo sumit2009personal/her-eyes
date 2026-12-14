@@ -26,15 +26,25 @@ included demo starts automatically.
 git clone https://github.com/sumit2009personal/her-eyes.git
 cd her-eyes
 python -m venv .venv
-.venv\Scripts\activate
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
 ```
 
-On macOS or Linux, activate the environment with:
+Activate the virtual environment:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+On macOS or Linux, use:
 
 ```bash
 source .venv/bin/activate
+```
+
+Then install the dependencies:
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
 ```
 
 ## Run
