@@ -23,7 +23,7 @@ included demo starts automatically.
 ## Setup
 
 ```bash
-git clone https://github.com/<your-github-username>/her-eyes.git
+git clone https://github.com/sumit2009personal/her-eyes.git
 cd her-eyes
 python -m venv .venv
 .venv\Scripts\activate
